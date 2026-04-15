@@ -1,0 +1,21 @@
+{
+  "name": "drupal-schema-scaffold",
+  "version": "0.1.0",
+  "description": "Scaffolds a Drupal config schema YAML from an existing config YAML file. See README.md.",
+  "files": [
+    "generate-drupal-schema.js",
+    "README.md"
+  ],
+  "bin": {
+    "drupal-schema-scaffold": "./generate-drupal-schema.js"
+  },
+  "scripts": {
+    "start": "node generate-drupal-schema.js"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
